@@ -25,7 +25,7 @@ B. Contoh Penggunaan Fitur Utama
     transaksi.beliProduk();
 }
 
-Contoh Outputnya (simulasi input):
+C. Contoh Outputnya (simulasi input):
 
 === DAFTAR PRODUK ===
 1. Sabun - Rp5000.0 (Stok: 10)
@@ -46,7 +46,7 @@ Grand Total   : Rp11000.0
 =========================
 Terima kasih sudah berbelanja!
 
-C. Desain Class/Struktur Program
+D. Desain Class/Struktur Program
 1. Produk.java
   a. Menyimpan data produk: nama, harga, dan stok.
   b. Memiliki konstanta PAJAK = 0.1.
@@ -70,7 +70,7 @@ C. Desain Class/Struktur Program
    b. Membuat array berisi beberapa produk awal.
    c. Membuat objek Transaksi dan menjalankan beliProduk().
    
-D. Konsep Pemrograman yang Diterapkan
+E. Konsep Pemrograman yang Diterapkan
 1. Class & Object
 Produk, Transaksi, StokHabisException, dan Main merupakan contoh penerapan class dan object.
 2. Constructor
@@ -88,7 +88,7 @@ Menangani input tidak valid dan stok habis dengan try-catch.
 8. Package
 Semua class berada dalam package AplikasiKasir.
 
-E. Contoh Output Program
+F. Contoh Output Program
 
 === DAFTAR PRODUK ===
 1. Sabun - Rp5000.0 (Stok: 10)
