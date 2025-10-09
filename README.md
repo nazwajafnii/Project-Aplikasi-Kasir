@@ -66,4 +66,5 @@ Grand Total   : Rp11000.0
 =========================
 Terima kasih sudah berbelanja!
 
-Link YouTube: Klik di sini untuk menonton
+Link YouTube: https://youtu.be/MAseLxWMMdk
+
