@@ -4,7 +4,49 @@ Program Aplikasi Kasir ini dibuat menggunakan konsep Pemrograman Berorientasi Ob
 Aplikasi ini menampilkan daftar produk, memproses pembelian, menghitung total harga beserta pajak, serta mencetak struk belanja.
 Program ini menerapkan konsep class, object, array, method, dan exception handling untuk menggambarkan alur transaksi secara efisien dan terstruktur.
 
-B. Struktur Program
+Fitur utama:
+- Manajemen produk (nama, harga, stok)
+- Proses transaksi pembelian
+- Perhitungan subtotal, pajak, dan total
+- Cetak struk belanja
+
+B. Contoh Penggunaan Fitur Utama
+
+     public static void main(String[] args) {
+        // Array produk (stok awal)
+        Produk[] produkList = {
+            new Produk("Sabun", 5000, 10),
+            new Produk("Shampoo", 15000, 5),
+            new Produk("Pasta Gigi", 12000, 8),
+            new Produk("Minyak Goreng", 20000, 3)
+        };
+        
+    Transaksi transaksi = new Transaksi(produkList);
+    transaksi.beliProduk();
+}
+
+Contoh Outputnya (simulasi input):
+
+=== DAFTAR PRODUK ===
+1. Sabun - Rp5000.0 (Stok: 10)
+2. Shampoo - Rp15000.0 (Stok: 5)
+3. Pasta Gigi - Rp12000.0 (Stok: 8)
+4. Minyak Goreng - Rp20000.0 (Stok: 3)
+Pilih nomor produk (0 untuk selesai): 1
+Jumlah beli: 2
+Ditambahkan: 2 x SABUN
+Pilih nomor produk (0 untuk selesai): 0
+
+=== STRUK BELANJA ===
+Sabun x2 = Rp10000.0
+-------------------------
+Total belanja : Rp10000.0
+Pajak (10%)   : Rp1000.0
+Grand Total   : Rp11000.0
+=========================
+Terima kasih sudah berbelanja!
+
+C. Desain Class/Struktur Program
 1. Produk.java
   a. Menyimpan data produk: nama, harga, dan stok.
   b. Memiliki konstanta PAJAK = 0.1.
@@ -28,7 +70,7 @@ B. Struktur Program
    b. Membuat array berisi beberapa produk awal.
    c. Membuat objek Transaksi dan menjalankan beliProduk().
    
-C. Konsep Pemrograman yang Diterapkan
+D. Konsep Pemrograman yang Diterapkan
 1. Class & Object
 Produk, Transaksi, StokHabisException, dan Main merupakan contoh penerapan class dan object.
 2. Constructor
@@ -46,7 +88,7 @@ Menangani input tidak valid dan stok habis dengan try-catch.
 8. Package
 Semua class berada dalam package AplikasiKasir.
 
-D. Contoh Output Program
+E. Contoh Output Program
 
 === DAFTAR PRODUK ===
 1. Sabun - Rp5000.0 (Stok: 10)
