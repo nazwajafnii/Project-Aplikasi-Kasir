@@ -1,4 +1,5 @@
 A. Deskripsi Program
+
 Program Aplikasi Kasir ini dibuat menggunakan konsep Pemrograman Berorientasi Objek (PBO) dalam bahasa Java.
 Aplikasi ini menampilkan daftar produk, memproses pembelian, menghitung total harga beserta pajak, serta mencetak struk belanja.
 Program ini menerapkan konsep class, object, array, method, dan exception handling untuk menggambarkan alur transaksi secara efisien dan terstruktur.
